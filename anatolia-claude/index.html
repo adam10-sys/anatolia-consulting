@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anatolia Consulting — Votre guide en Turquie : santé, business, études, tourisme. Accompagnement de A à Z depuis la RDC.">
+    <meta name="theme-color" content="#0e7c8c">
+    <title>Anatolia Consulting — Votre guide en Turquie</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Anatolia Consulting — Accueil">Anatolia <span>Consulting</span> <span>.</span></a>
+
+        <div class="nav-overlay" id="nav-overlay"></div>
+
+        <nav class="nav-bar" id="main-navigation" aria-label="Navigation principale">
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Comment ça marche</a></li>
+                <li><a href="#engagements">Nos engagements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="h-btn"><span>Parler de mon projet</span></a>
+        </nav>
+
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="main">
+
+        <!-- HERO -->
+        <section class="hero-section reveal" id="top">
+            <div class="hero-media">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1920&q=80"
+                     alt="Vue panoramique d'Istanbul, Turquie" loading="eager" fetchpriority="high">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <p class="kicker">Basé en Turquie · FR · EN · TR · Lingala</p>
+                <h1>La Turquie, <em>bien accompagné</em>, quel que soit votre objectif.</h1>
+                <p class="lead">Depuis la RDC jusqu'à Istanbul : santé, business, études ou tourisme, nous préparons votre séjour de A à Z, avec une présence locale à chaque étape.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="h-btn"><span>Démarrer ma demande</span></a>
+                    <a href="#services" class="link-arrow">Découvrir nos services</a>
+                </div>
+            </div>
+
+            <a href="#services" class="scroll-cue" aria-label="Défiler vers les services">
+                <span></span>
+            </a>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats reveal" aria-label="Chiffres clés">
+            <div class="stats-grid">
+                <div class="stat">
+                    <p class="stat-num" data-target="30" data-suffix="+">0</p>
+                    <p class="stat-label">Clients accompagnés</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-num" data-target="24" data-suffix="h">0</p>
+                    <p class="stat-label">Délai de réponse</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-num" data-text="Istanbul">0</p>
+                    <p class="stat-label">Présence locale</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-num" data-text="4 langues">0</p>
+                    <p class="stat-label">Langues parlées</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="service reveal" id="services">
+            <header class="section-head">
+                <p class="kicker">Nos services</p>
+                <h2>Quel est votre objectif en Turquie ?</h2>
+                <p class="section-sub">Six domaines, un seul interlocuteur. Choisissez votre parcours, nous nous occupons du reste.</p>
+            </header>
+
+            <div class="service-carousel">
+                <div class="service-scroll" id="service-scroll">
+                    <div class="service-cards">
+
+                        <article class="s-card">
+                            <a href="sante.html" class="s-img" aria-label="En savoir plus sur le service Santé">
+                                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" alt="Traitement médical en Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Santé & traitement médical</h3>
+                                <p>Prise en charge hospitalière, rendez-vous spécialistes et suivi complet.</p>
+                                <a href="sante.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                        <article class="s-card">
+                            <a href="dentaire.html" class="s-img" aria-label="En savoir plus sur le service Clinique dentaire">
+                                <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=80" alt="Clinique dentaire en Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Clinique dentaire</h3>
+                                <p>Devis clair, clinique vérifiée, hébergement pendant les soins.</p>
+                                <a href="dentaire.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                        <article class="s-card">
+                            <a href="business.html" class="s-img" aria-label="En savoir plus sur le service Business">
+                                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Business et fournisseurs en Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Business & fournisseurs</h3>
+                                <p>Sourcing, visites d'usines, mise en relation et négociation sur place.</p>
+                                <a href="business.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                        <article class="s-card">
+                            <a href="transit.html" class="s-img" aria-label="En savoir plus sur le service Transit et cargo">
+                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Transit et cargo depuis la Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Transit & cargo / conteneurs</h3>
+                                <p>Transitaire fiable pour vos expéditions par cargo ou conteneur.</p>
+                                <a href="transit.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                        <article class="s-card">
+                            <a href="etudes.html" class="s-img" aria-label="En savoir plus sur le service Études universitaires">
+                                <img src="https://images.pexels.com/photos/7683692/pexels-photo-7683692.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Études universitaires en Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Inscriptions universitaires</h3>
+                                <p>Choix de l'université, dossier, visa étudiant et logement.</p>
+                                <a href="etudes.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                        <article class="s-card">
+                            <a href="tourisme.html" class="s-img" aria-label="En savoir plus sur le service Tourisme">
+                                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80" alt="Tourisme en Turquie" loading="lazy">
+                            </a>
+                            <div class="s-body">
+                                <h3>Tourisme en Turquie</h3>
+                                <p>Circuits sur mesure à Istanbul, Cappadoce, Antalya et ailleurs.</p>
+                                <a href="tourisme.html" class="link-arrow">En savoir plus</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="scroll-hint" id="scroll-hint" aria-label="Faire glisser pour voir d'autres cartes" type="button">
+                    <span>Glisser</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+                    </svg>
+                </button>
+
+                <div class="scroll-indicator" aria-hidden="true">
+                    <div class="scroll-progress"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="process reveal" id="process">
+            <header class="section-head">
+                <p class="kicker">Comment ça marche</p>
+                <h2>Un seul processus, du premier message à votre arrivée.</h2>
+            </header>
+
+            <div class="process-list">
+                <article class="p-step">
+                    <p class="p-num">01</p>
+                    <h3>Contactez-nous</h3>
+                    <p>Un premier échange gratuit, dans votre langue. WhatsApp ou formulaire, selon votre préférence.</p>
+                </article>
+                <article class="p-step">
+                    <p class="p-num">02</p>
+                    <h3>Plan personnalisé</h3>
+                    <p>Devis clair, étapes détaillées, calendrier réaliste. Vous savez exactement ce qui vous attend.</p>
+                </article>
+                <article class="p-step">
+                    <p class="p-num">03</p>
+                    <h3>Accompagnement sur place</h3>
+                    <p>Nous vous accueillons à l'aéroport, à l'hôpital ou à votre nouveau logement. Présents à chaque étape.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ENGAGEMENTS -->
+        <section class="engagements reveal" id="engagements">
+            <header class="section-head">
+                <p class="kicker">Nos engagements</p>
+                <h2>Trois choses que nous ne négocierons jamais.</h2>
+            </header>
+
+            <div class="eng-grid">
+                <article class="eng-card">
+                    <div class="eng-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 3.5 9.5 9 10 5.5-.5 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </div>
+                    <h3>Indépendants</h3>
+                    <p>Aucune commission versée par une clinique, une université ou un fournisseur en particulier. Notre conseil n'est pas à vendre.</p>
+                </article>
+
+                <article class="eng-card">
+                    <div class="eng-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <h3>Un interlocuteur unique</h3>
+                    <p>Un seul gestionnaire de dossier du début à la fin. Pas de transfert, pas besoin de répéter votre histoire.</p>
+                </article>
+
+                <article class="eng-card">
+                    <div class="eng-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>Directs et transparents</h3>
+                    <p>Nous vous donnons le calendrier et le coût réalistes dès le départ, même quand ce n'est pas ce que vous espériez entendre.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="pre-foot reveal" id="contact">
+            <div class="pre-foot-inner">
+                <p class="kicker">Parlons de votre projet</p>
+                <h3>Prêt à préparer votre séjour en Turquie ?</h3>
+                <p>Un échange de 20 minutes suffit généralement pour savoir ce qui est possible, combien ça coûte, et combien de temps ça prend.</p>
+                <div class="cta-actions">
+                    <a href="https://wa.me/905318585280" target="_blank" rel="noopener" class="h-btn"><span>Discuter sur WhatsApp</span></a>
+                    <a href="mailto:adamamosala6@gmail" class="link-arrow">Ou par email</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="foot-list">
+            <div class="foot-brand">
+                <h4>Anatolia <span>.</span></h4>
+                <p>Votre guide en Turquie, de l'arrivée au retour.</p>
+            </div>
+            <div>
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="sante.html">Santé</a></li>
+                    <li><a href="dentaire.html">Dentaire</a></li>
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="transit.html">Transit & cargo</a></li>
+                    <li><a href="etudes.html">Études</a></li>
+                    <li><a href="tourisme.html">Tourisme</a></li>
+                </ul>
+            </div>
+            <div>
+                <div><h5>Contact</h5><p>+90 5318585280</p><p>adamamosala6@gmail.com</p><p>Istanbul, Turquie</p></div>
+            </div>
+        </div>
+        <div class="foot-bottom">
+            <p>© <span id="year"></span> Anatolia Consulting. Tous droits réservés.</p>
+            <p>created by Adam</p>
+        </div>
+    </footer>
+
+</body>
+</html>
